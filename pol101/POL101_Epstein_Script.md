@@ -1,10 +1,10 @@
 # Presentation Script: "Access, Protection, Reckoning"
 ### Jeffrey Epstein and the Limits of Democratic Accountability · POL 101 · Group 4
 
-**Format:** 4 speakers · **Target: about 17:15 spoken** (about 2,100 words at a calm 130 words per minute, plus scripted pauses) · **Hard max: 20:00**. The margin covers nerves, laughs and slide hiccups. If your 20 minutes *includes* Q&A, the margin is your Q&A time, and the ✂️ cuts save about another 1:30.
+**Format:** 4 speakers · **Target: about 18:00 spoken** (about 2,300 words at a calm 130 words per minute, plus scripted pauses) · **Hard max: 20:00**. The margin covers nerves, laughs and slide hiccups. If your 20 minutes *includes* Q&A, the margin is your Q&A time, and the ✂️ cuts save about another 1:30.
 
 Replace **S1–S4** with your names. Suggested split by personality:
-- **S1, Host / Anchor:** the calmest, most confident speaker. Opens, closes, and rescues anyone who blanks.
+- **S1, Host / Anchor:** the calmest, most confident speaker. Opens, presents the US vs. UK comparison, closes, and rescues anyone who blanks.
 - **S2, Access:** good storyteller, comfortable pointing at visuals.
 - **S3, Protection:** the most serious, steady voice. Carries the survivors section.
 - **S4, Reckoning:** high energy, good timing for the one light moment.
@@ -31,11 +31,12 @@ Replace **S1–S4** with your names. Suggested split by personality:
 | Time | Speaker | Section | Slides | Handoff line (last words before passing) |
 |---|---|---|---|---|
 | 0:00–3:00 | S1 | Hook + Introduction | 1–2 | "…who did he know?" |
-| 3:00–6:45 | S2 | Act 1: Access | 3–5 | "…back to Florida, 2008." |
-| 6:45–10:30 | S3 | Act 2: Protection | 6–8 | "…they finally got some answers." |
-| 10:30–15:00 | S4 | Act 3: Reckoning | 9–11 | "…Let's bring it together." |
-| 15:00–17:15 | All (relay) | Conclusion | 12–13 | "Thank you. We're happy to take your questions." |
-| 17:15–20:00 | All | Q&A / buffer | 14 (References) | — |
+| 3:00–7:00 | S2 | Act 1: Access | 3–5 | "…back to Florida, 2008." |
+| 7:00–10:55 | S3 | Act 2: Protection | 6–8 | "…they finally got some answers." |
+| 10:55–14:55 | S4 | Act 3: Reckoning | 9–10b (incl. chart) | "…not every country handled this the same way." |
+| 14:55–15:50 | S1 | Act 3: US vs. UK | 11 | "…Let's bring it together." |
+| 15:50–18:00 | All (relay) | Conclusion | 12–13 | "Thank you. We're happy to take your questions." |
+| 18:00–20:00 | All | Q&A / buffer | 14 (References) | — |
 
 ---
 
@@ -102,7 +103,7 @@ So let's start with the question everyone asks first. **[Turn toward S2.]** Who 
 
 ---
 
-# PART 2: ACT 1, ACCESS · S2 · (3:00–6:45)
+# PART 2: ACT 1, ACCESS · S2 · (3:00–7:00)
 
 ### Slide 3: The network
 
@@ -138,9 +139,11 @@ That's why 2008 is the line we care about. **[EYES]** Before it, you could say "
 **S2:**
 So how does a convicted sex offender keep getting invited? Political scientists call it **social capital**. In plain English: **who you know is a kind of money, and you can spend it.**
 
+Back in 1956, the sociologist **C. Wright Mills** described what he called the **"power elite"**: leaders in politics, business and big institutions who all move in the same small circle. Epstein **bought his way into that circle.**
+
 Here's how Epstein spent his. **[Point to each step as you go.]**
 
-**Step one: money.** He gave to elite institutions. Harvard received about **nine million dollars** from him between 1998 and 2008. MIT's Media Lab took his money **even after** his conviction, and when that came out in 2019, its director resigned.
+**Step one: money.** He gave to elite institutions. According to **Harvard's own 2020 review**, it received about **nine million dollars** from him between 1998 and 2008. MIT's Media Lab took his money **even after** his conviction, and when that came out in 2019, its director resigned.
 
 **Step two: hospitality.** The jet, the mansions, the island, the dinner parties.
 
@@ -161,11 +164,11 @@ Now, to be honest about what this shows: **we can show access**, meaning the fli
 
 So he had access. **[BEAT]** But did that access change how **the law** treated him? For that, **[turn toward S3]** we have to go back to Florida, 2008.
 
-> ⏱ **Checkpoint: 6:45.** If you're past 7:15, S3 should skip both ✂️ lines in Act 2.
+> ⏱ **Checkpoint: 7:00.** If you're past 7:30, S3 should skip both ✂️ lines in Act 2.
 
 ---
 
-# PART 3: ACT 2, PROTECTION · S3 · (6:45–10:30)
+# PART 3: ACT 2, PROTECTION · S3 · (7:00–10:55)
 
 ### Slide 6: The timeline of the deal
 
@@ -195,11 +198,11 @@ So, was this unequal justice? Let's be fair. Three facts.
 
 **Two** *(finger)*: The deal stayed mostly out of the public eye for **ten years**, until a Miami Herald reporter, **Julie K. Brown**, tracked down the survivors and published an investigation in 2018 called *"Perversion of Justice."*
 
-**Three** *(finger)*: When the Justice Department reviewed Acosta's decision in 2020, it found he showed **"poor judgment"**, but it did **not** find professional misconduct.
+**Three** *(finger)*: When the **Justice Department's own internal review** looked at Acosta's decision in 2020, it found he showed **"poor judgment"**, but it did **not** find professional misconduct.
 
 So, did anyone take a bribe? **There's no proof of that.** (slow) But that's not the only way justice becomes unequal. A rich man with elite lawyers got a deal that ordinary defendants almost never get, and the rules meant to protect victims were broken.
 
-**[EYES]** Unequal justice doesn't need a bribe. **Sometimes it just needs a very expensive legal team.**
+**[EYES]** Unequal justice doesn't need a bribe. **Sometimes it just needs a very expensive legal team.** That's why political scientists treat equal treatment under the law, the **rule of law**, as a basic test of whether a democracy is working.
 
 ### Slide 8: The survivors
 
@@ -224,18 +227,18 @@ And yet, **they didn't stop.** They sued. They testified. They went to journalis
 
 **[EYES]** And eleven years after that deal, **[turn toward S4]** they finally got some answers.
 
-> ⏱ **Checkpoint: 10:30.**
+> ⏱ **Checkpoint: 10:55.**
 
 ---
 
-# PART 4: ACT 3, RECKONING · S4 · (10:30–15:00)
+# PART 4: ACT 3, RECKONING · S4, then S1 · (10:55–15:50)
 
 ### Slide 9: The accountability scorecard
 
 **[CLICK]** *(Slide 9: scorecard table. Rows appear one at a time, each with ✅ / ❌ / ⚠️.)*
 
 **S4:**
-Thanks, [S3]. Political scientists call this part **accountability**: **who can make the powerful answer for what they did?** Sometimes it's institutions checking each other, like courts and Congress. Sometimes it's outsiders, like journalists and citizens.
+Thanks, [S3]. Political scientists call this **accountability**: **who can make the powerful answer for what they did?** Sometimes it's institutions, like courts and Congress. Sometimes it's outsiders, like journalists and citizens.
 
 So let's keep it simple. **Let's score them.** Who actually did their job?
 
@@ -245,7 +248,7 @@ So let's keep it simple. **Let's score them.** Who actually did their job?
 
 **[CLICK]** **The government.** Days later, Alexander Acosta, by then the **US Secretary of Labor**, resigned. A real political cost. ✅
 
-**[CLICK]** **Prisons.** A month later, Epstein was found dead in his cell. The medical examiner ruled it a suicide, but a Justice Department investigation later found serious failures by prison staff. ❌ **[BEAT]** So he **never faced trial**. And when official explanations look incomplete, people fill the gaps themselves. That's a big reason this case became a magnet for conspiracy theories.
+**[CLICK]** **Prisons.** A month later, Epstein was found dead in his cell. The medical examiner ruled it a suicide, but in 2023 the **Justice Department's Inspector General** found serious failures by prison staff. ❌ **[BEAT]** So he **never faced trial**. And when official explanations look incomplete, people fill the gaps themselves. Hold that thought, because in a minute we'll see the numbers.
 
 **[CLICK]** **Courts.** His long-time associate **Ghislaine Maxwell** was convicted in 2021 and sentenced to **twenty years**. ✅
 
@@ -258,9 +261,9 @@ So let's keep it simple. **Let's score them.** Who actually did their job?
 **[CLICK]** *(Slide 10: three-step mini timeline. Keep the big number hidden for now.)*
 
 **S4:**
-In July 2025, the Justice Department and the FBI said there was **no "client list"** and nothing more to release. That set off a huge backlash, and **not just from one party**. Plenty of the President's own supporters were furious too.
+In July 2025, the Justice Department and the FBI said there was **no "client list"** and nothing more to release. The backlash came from **both parties**, including the President's own supporters.
 
-So a **Republican**, Thomas Massie, and a **Democrat**, Ro Khanna, teamed up to **force a vote** that party leaders didn't want to hold.
+So a **Republican**, Thomas Massie, and a **Democrat**, Ro Khanna, teamed up to **force a vote** party leaders didn't want.
 
 After months of pressure, the President reversed course and backed the bill. And the final vote in the House was…
 
@@ -276,14 +279,33 @@ The Senate passed it unanimously, and in **November 2025**, the **Epstein Files 
 
 > 📝 **[UPDATE BEFORE PRESENTING: add one sentence on where the file releases stand now, from current news.]**
 
-(slower) But here's where it gets complicated. **Both parties used this case as a weapon**: Democrats pointing at Trump, Republicans pointing at Clinton. And full transparency has a cost. Release everything, and **innocent people can be smeared** just for appearing in a document, and **victims can be exposed**. Getting that balance right is a real challenge for any democracy.
+(slower) And it got complicated. **Both parties used the case as a weapon**: Democrats pointing at Trump, Republicans at Clinton. And full transparency has a cost. Release everything, and **innocent people can be smeared** just for appearing in a document, and **victims can be exposed**.
 
-### Slide 11: US vs UK
+### Slide 10b: Did transparency restore trust? (the data chart)
+
+**[CLICK]** *(Slide 10b: simple bar chart titled "Americans who think the government is hiding information about Epstein's clients." Three bars appear one at a time: **Jul 2025: 69%**, **Dec 2025: 70%**, **Feb 2026: 75%**. A thin marker between the first two bars reads "Law passed, Nov 2025". Footer: "Source: Reuters/Ipsos national polls, Jul 2025 (n=1,027), Dec 2025 (n=4,434), Feb 2026 (n=1,117). Question wording varied slightly between polls.")*
+
+**S4:**
+So, did transparency fix public trust? **According to Reuters/Ipsos polling**, in July 2025, **sixty-nine percent** of Americans believed the government was hiding information about Epstein's clients.
+
+**[CLICK]** After the law passed and the first files came out? That number **didn't fall.**
+
+**[CLICK]** By February 2026, it was **seventy-five percent.** Three out of four Americans.
+
+**[BEAT]** (slow) Passing a transparency law is one thing. **Winning back trust is much harder.**
+
+> 📝 **[Before presenting: check for a newer Reuters/Ipsos or other major poll and add it as a fourth bar if there is one. Keep the footer accurate.]**
+
+**[EYES]** But not every country handled this the same way. **[Turn toward S1.]**
+
+> ⏱ **Checkpoint: 14:55.** S1 is already walking up.
+
+### Slide 11: US vs UK · *S1 returns*
 
 **[CLICK]** *(Slide 11: two columns, US | UK)*
 
-**S4:**
-One last thing: let's compare countries, which is one of political science's best tools.
+**S1:**
+Thanks, [S4]. Comparing countries is one of political science's best tools, so let's look across the Atlantic.
 
 **In Britain**, consequences came **fast**, and they came from the top. **Prince Andrew** lost his military titles and royal roles, settled a lawsuit with Virginia Giuffre, and in 2025 lost the title "Prince" altogether. **Peter Mandelson** was fired as ambassador within days of his emails becoming public.
 
@@ -295,13 +317,13 @@ But here's the uncomfortable part. **[BEAT]** In both countries, after all these
 
 **[PAUSE]**
 
-So what does all of this tell us? **[All four step forward.]** Let's bring it together.
+So what does all of this tell us? **[S2, S3 and S4 step up beside S1.]** Let's bring it together.
 
-> ⏱ **Checkpoint: 15:00.**
+> ⏱ **Checkpoint: 15:50.** S2, S3 and S4 should already be in line beside S1.
 
 ---
 
-# PART 5: CONCLUSION, THE RELAY · ALL FOUR · (15:00–17:15)
+# PART 5: CONCLUSION, THE RELAY · ALL FOUR · (15:50–18:00)
 
 > **Staging:** all four stand in a line facing the audience. Each speaker takes **one small step forward** to speak, then steps back. This shows the audience the group worked as one team, and it makes the summary easy to follow: one person, one idea.
 
@@ -351,11 +373,11 @@ The question for all of us, as citizens and as future voters, is whether we keep
 
 **[CLICK to Slide 14 (References). All four stay standing and smile. Don't start packing up.]**
 
-> ⏱ **Finish: about 17:15.**
+> ⏱ **Finish: about 18:00.**
 
 ---
 
-# Q&A PLAYBOOK (17:15–20:00)
+# Q&A PLAYBOOK (18:00–20:00)
 
 **Rules for everyone:**
 1. **Repeat or rephrase the question** out loud so the whole room hears it. This also buys you 3 seconds to think.
@@ -388,7 +410,7 @@ The question for all of us, as citizens and as future voters, is whether we keep
 
 ### Pacing
 - Target speed is **about 130 words per minute**. That's slower than normal conversation. If it feels slightly too slow to you, it's right.
-- **Numbers need space.** Pause before and after every big number (13 months, 9 million, 290 million, 427–1).
+- **Numbers need space.** Pause before and after every big number (13 months, 9 million, 290 million, 427–1, 75%).
 - The **two slowest moments** in the talk are the hook (Slide 1) and the survivors (Slide 8). The **fastest and most energetic** moment is the scorecard (Slide 9).
 
 ### Body language

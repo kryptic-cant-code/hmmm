@@ -196,6 +196,7 @@ Full citations of every source used on the slides. Every non-original figure, nu
 | 6 | Horizontal timeline 2005–2025 | Logical order and easy to follow |
 | 9 | Scorecard table with ✅ / ❌ / ⚠️ | Instantly readable comparison |
 | 10 | Vote result "427–1" large, with a 3-step mini-timeline | Shows bipartisan political drama |
+| 10b | **Bar chart:** Reuters/Ipsos, share of Americans who think the government is hiding Epstein information (Jul 2025: 69% · Dec 2025: 70% · Feb 2026: 75%) | The talk's one real data graph (rubric: "graphs/figures"). Shows trust did not recover after the Transparency Act |
 | 11 | Two-column US vs. UK | Comparative politics at a glance |
 
 **Rules for slides:** at most about 6 lines of text per slide, font 24pt or larger, a source footer on every slide with outside data, no sensational photos, and the speaker *says* the details while the slide *shows* the idea.
