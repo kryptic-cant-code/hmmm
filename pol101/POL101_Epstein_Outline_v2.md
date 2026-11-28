@@ -17,9 +17,8 @@ Three acts, each answering one question and each built on one political science 
 | **2. Protection** | Did that access change how the law treated him? | Rule of law / equality before the law | The 2008 Non-Prosecution Agreement (Acosta) |
 | **3. Reckoning** | Who finally held power to account, and how political was it? | Accountability (horizontal vs. vertical) and the politics of transparency | Acosta's resignation, UK fallout, the 2025 Epstein Files Transparency Act |
 
-**Suggested timing (15-minute slot, adjust proportionally):**
-Intro 2:00 · Act 1 3:30 · Act 2 3:30 · Act 3 4:00 · Conclusion 2:00 · (Q&A after)
-**About 12 to 14 slides.** One speaker per act plus one for intro and conclusion works well for a group of 4 or 5.
+**Timing (20-minute maximum):** about 18:00 spoken, then Q&A. Intro about 2:00 · Act 1 about 4:00 · Act 2 about 3:30 · Act 3 about 5:30 · Conclusion about 2:30.
+**About 14 slides.** Four speakers with equal time (about 4:30 each): **S1** slides 1–3 · **S2** slides 4–7 · **S3** slides 8–10 · **S4** slides 10b–13 (conclusion delivered by S4 alone). The script has the full split.
 
 ---
 
@@ -66,7 +65,7 @@ We show a few selected cases rather than a list of names. The key column is **"C
 
 ### Slide 4: The mechanism, or how access turns into legitimacy
 Walk the audience around a simple cycle diagram:
-1. **Money** → donations to elite institutions (e.g. Harvard received about $9 million in gifts from Epstein, 1998–2008, according to its own 2020 review; MIT Media Lab took about $850k, some of it after the conviction, and its director resigned in 2019).
+1. **Money** → donations to institutions that sit next to political power (e.g. Harvard received about $9 million in gifts from Epstein, 1998–2008, according to its own 2020 review; its president for part of that time, Larry Summers, had just left the Treasury). Universities train officials, advise governments and lend credibility.
 2. **Hospitality** → private jet, homes, island, dinners, introductions.
 3. **Association** → photos and meetings with respected figures signal that he is "acceptable."
 4. **Legitimacy** → that respectability opens more doors and makes people less willing to believe accusers.
@@ -127,7 +126,7 @@ Walk the audience around a simple cycle diagram:
 | **Executive branch** | Labor Secretary **Acosta resigned** (July 2019) | ✅ Political cost was real |
 | **Federal prisons** | Epstein died in custody (Aug 2019), ruled suicide. DOJ Inspector General (2023) found serious **negligence and misconduct** by staff | ❌ Fueled public distrust |
 | **Courts** | **Ghislaine Maxwell** convicted (2021), 20-year sentence | ✅ The only other person convicted |
-| **Civil courts & regulators** | JPMorgan settled with victims ($290M) and the US Virgin Islands ($75M); Deutsche Bank paid $75M to victims and a $150M NY regulatory fine; a victims' compensation program paid about $121M | ✅ Accountability through money, not prison |
+| **Governments & regulators** | The US Virgin Islands government sued JPMorgan ($75M settlement); New York state regulators fined Deutsche Bank $150M; JPMorgan also paid $290M to victims | ✅ Other parts of government used the wallet when prosecutors didn't act |
 | **Congress** | Epstein Files Transparency Act, 2025 (next slide) | ⚠️ Real, but deeply politicized |
 
 - **Takeaway line:** "The most effective accountability came *last*, from *outside* the criminal justice system."
@@ -160,7 +159,7 @@ This is the strongest *political* case in the talk.
 **Summary of major points (one line per act):**
 1. **Access:** Epstein used money and hospitality to build social capital among political elites, and many relationships *continued after his conviction*.
 2. **Protection:** the 2008 deal shows how wealth and elite legal power can produce unequal justice even without proven corruption, and victims paid the price.
-3. **Reckoning:** accountability arrived late and mostly from journalists, survivors, civil courts and Congress, and it became deeply partisan.
+3. **Reckoning:** accountability arrived late and mostly from journalists, survivors, state governments and Congress, and it became deeply partisan.
 
 **Limitations (the rubric requires this):**
 - We can document **access**, not proven **influence** over policy.
@@ -174,7 +173,7 @@ This is the strongest *political* case in the talk.
 - **Enforce victims' rights:** victims must be consulted before plea or non-prosecution deals (the CVRA failure of 2008).
 - **Review of sweetheart deals:** independent review when high-profile defendants get unusually lenient agreements.
 - **Disclosure:** stronger public disclosure of gifts, travel and hospitality for officials and ex-officials who remain influential.
-- **Institutional due diligence:** universities and banks should vet major donors and clients, as Harvard and MIT adopted after 2019–2020.
+- **Enforce banking rules:** regulators should enforce the existing rules that require banks to flag suspicious payments.
 
 **Take-home message (end on the hook):**
 > "Remember the 13 months and the 12-hour work-release days. The real test of a democracy is whether its rules still apply to people who can afford to make them bend. In the Epstein case, they bent. The question for all of us, as citizens and future voters, is whether we keep demanding that they don't."
