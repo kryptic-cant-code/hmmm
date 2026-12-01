@@ -152,7 +152,7 @@ Thanks, [S1]. Political scientists call it **social capital**: **who you know is
 
 **Tool one: money.** **According to the Center for Responsive Politics**, between 1989 and 2003 he gave about **139,000 dollars to Democrats** and about **18,000 to Republicans**, including Bill Clinton, Hillary Clinton's Senate campaign, and Senator Chuck Schumer.
 
-**Tool two: favours.** Released files show him arranging meetings, giving tax advice and opening career doors. In politics, **a favour creates a debt.**
+**Tool two: favours.** He sold advice and introductions. The billionaire Leon Black paid him **158 million dollars** for tax and estate advice, **according to a review by Black's own firm**. In politics, **a favour creates a debt.**
 
 **Tool three: hospitality.** The jet, the mansions, the island, the dinner parties.
 
@@ -239,7 +239,7 @@ And yet, **they didn't stop.** They sued, using a law Congress wrote to protect 
 
 **[CLICK]** **The government.** Days later, Alexander Acosta, by then **Secretary of Labor**, resigned. ✅
 
-**[CLICK]** **Prisons.** A month later, Epstein died in a federal jail. In 2023 the **Justice Department's Inspector General** found serious failures by staff. ❌ He **never faced trial**.
+**[CLICK]** **Prisons.** A month later, Epstein died in a federal jail. The medical examiner ruled it a suicide, but in 2023 the **Justice Department's Inspector General** found serious failures by staff. ❌ He **never faced trial**.
 
 **[CLICK]** **Courts.** His associate **Ghislaine Maxwell** was convicted in 2021 and sentenced to **twenty years**. ✅
 
@@ -278,14 +278,14 @@ But did any of it **win back public trust?** **[Turn toward S4.]**
 
 ### Slide 10b: Did transparency restore trust? · *corner label: Act 3 · Reckoning*
 
-**[CLICK]** *(Slide 10b: bar chart titled "Americans who think the government is hiding information about Epstein's clients." Bars appear one per click: **Jul 2025: 69%** · **Dec 2025: 70%** · **Feb 2026: 75%**. A marker between the first two bars reads "Law passed, Nov 2025". Below the chart, two small stat boxes for Feb 2026: **53%** "lowered my trust in leaders" · **69%** "the powerful are rarely held accountable". Footer: "Source: Reuters/Ipsos national polls, Jul 2025 (n=1,027), Dec 2025 (n=4,434), Feb 2026 (n=1,117).")*
+**[CLICK]** *(Slide 10b: bar chart titled "Americans who think the government is hiding information about Epstein's clients." Bars appear one per click: **Jul 2025: 69%** · **Dec 2025: 70%** · **Feb 2026: 75%**. A marker between the first two bars reads "Law passed, Nov 2025". Below the chart, two small stat boxes for Feb 2026: **65%** "hiding information about his death" · **2 in 3** "the powerful are rarely held accountable". Footer: "Source: Reuters/Ipsos national polls, Jul 2025 (n=1,027), Dec 2025 (n=4,434), Feb 2026 (n=1,117).")*
 
 **S4:**
 Thanks, [S3]. Short answer: **no.**
 
 **[CLICK]** **According to Reuters/Ipsos polling**, in July 2025, **69 percent** of Americans believed the government was hiding information about Epstein's clients. **[CLICK]** After the law passed? It **didn't fall.** **[CLICK]** By February 2026, it was **75 percent.**
 
-**[CLICK]** The same February poll found that **53 percent** say the files lowered their trust in political and business leaders, and **69 percent** say the files show that powerful people are **rarely held accountable**.
+**[CLICK]** The same February poll found that **65 percent** think the government is hiding information about **his death** too. And on a different question, **more than two in three** said the files show that powerful people are **rarely held accountable**.
 
 (slower) And **both parties used the case as a weapon**: Democrats pointing at Trump, Republicans at Clinton. By the **2026 midterms**, Democrats were running ads accusing Republicans of a cover-up, and **Democrats won both chambers of Congress**. To be fair, Epstein was **one factor among several**, not the cause.
 
@@ -426,7 +426,6 @@ Recent facts can change. Check each against current reporting the week you prese
 - Whether the **second Epstein Files Transparency Act** has passed the House (Slide 10).
 - Details of **Epstein-related campaign ads** in the 2026 midterms (Slide 10b). Keep "one factor among several".
 - Status of the **Mandelson, Andrew and Jagland** cases, and the **Starmer** leadership crisis (Slide 11).
-- The "released files show favours" line on Slide 4: be ready to name the specific document if asked.
 - Any newer **Reuters/Ipsos** poll to add as a fourth bar (Slide 10b).
 
 # SOURCES FOR SLIDE 14 (References)
@@ -436,6 +435,7 @@ Recent facts can change. Check each against current reporting the week you prese
 - US DOJ Office of Professional Responsibility report on the 2008 agreement (2020)
 - US DOJ Office of the Inspector General report on Epstein's custody and death (2023)
 - Center for Responsive Politics: Epstein's federal political donations, 1989–2003
+- Dechert LLP review for Apollo Global Management on Leon Black's payments to Epstein (2021)
 - Court filings in *Government of the US Virgin Islands v. JPMorgan Chase* (2023)
 - Epstein Files Transparency Act (2025); House Oversight Committee releases
 - Reuters/Ipsos national polls: July 2025, December 2025, February 2026
