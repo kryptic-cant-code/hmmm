@@ -123,14 +123,14 @@ Epstein's story tests all three. **[CLICK]** *(roadmap appears)* I'll cover **wh
 
 So: **who did he know?**
 
-### Slide 3: The network · *corner label: Act 1 · Access*
+### Slide 3: Who he knew · *corner label: Act 1 · Access*
 
-**[CLICK]** *(Slide 3: Epstein in the centre, five people around him, all lines grey. Source footer: flight records; New York magazine, 2002; House Oversight Committee email release, 2025.)*
+**[CLICK]** *(Slide 3: contact timeline, 1990–2019. One grey bar per person showing the years of documented contact. Source footer: flight records; New York magazine, 2002; House Oversight Committee email release, 2025.)*
 
 **S1:**
 (light) **Almost everyone.** We picked **five** well-documented relationships.
 
-**[Point to each person as you say their name.]**
+**[Point to each person's bar as you say their name.]**
 
 In the US: former President **Bill Clinton**, who, **according to flight records and his own office**, flew on Epstein's jet several times in 2002 and 2003. And **Donald Trump**, who socialized with him in the '90s and, in a **2002 *New York* magazine interview**, called him a "terrific guy." Both deny any knowledge of his crimes, and **neither has been charged with anything**.
 
@@ -138,7 +138,7 @@ Abroad: former Israeli Prime Minister **Ehud Barak**, and **Peter Mandelson**, l
 
 Here's the question that matters. **[BEAT]** Not "did they know him?" but: **did they stay in touch after 2008**, once he was a **convicted sex offender**?
 
-**[CLICK]** *(lines that continued after 2008 turn red)*
+**[CLICK]** *(a red line drops in at 2008, and every part of a bar after it turns red)*
 
 **[PAUSE. Let them look.]**
 
@@ -328,7 +328,7 @@ Both parties used that distrust. Democrats ran most of the **160-plus** Epstein 
 **S4:**
 In Britain, Peter Mandelson and Andrew Mountbatten-Windsor were both **arrested**. **Neither has been charged**, and both deny wrongdoing. In Norway, former Prime Minister Thorbjørn Jagland was **charged** with corruption. He denies it. In the US: resignations, but **no new charges**. So if you picked Britain or Norway, you were right. **Europe moved against its own officials. America waited** for journalists and survivors.
 
-And across all three countries, how many people have been **convicted**? **[PAUSE. Let them think.]** **Two.** Epstein, and Ghislaine Maxwell.
+And across all three countries, how many people have been **convicted**? **[PAUSE. Let them think.]** **[CLICK]** *(banner: "Convicted: 2")* **Two.** Epstein, and Ghislaine Maxwell.
 
 ### Slide 14: What we found · *corner label: Conclusion*
 
