@@ -76,7 +76,7 @@ parts.append(f'<rect x="120" y="444" width="660" height="2" fill="{INK}"/>')
 
 # members
 parts.append(text(MONO_B, "MEMBERS", 120, 520, 22, RED, spacing=4))
-names = ["Md Ruhul Amin Raiyan", "Shaila Zerin", "Jariful Hasan Jisan", "Farin Fatima Islam"]
+names = ["Md Ruhul Amin Raiyan", "Jariful Hasan Jisan", "Shaila Zerin", "Farin Fatima Islam"]
 for i, n in enumerate(names):
     y = 590 + i * 82
     parts.append(text(MONO_B, f"0{i + 1}", 120, y, 22, "#7A6F65"))
