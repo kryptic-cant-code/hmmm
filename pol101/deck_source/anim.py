@@ -15,6 +15,7 @@ src, dst = sys.argv[1], sys.argv[2]
 zin = zipfile.ZipFile(src)
 zout = zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED)
 report = {}
+morphs = set()
 
 for item in zin.infolist():
     data = zin.read(item.filename)
@@ -30,6 +31,13 @@ for item in zin.infolist():
             builds.setdefault(int(m.group(2)), []).append((c.get("id"), kind, c.get("name"), m.group(1)))
         xml = data.decode("utf-8")
         trans = '<p:transition spd="med"><p:fade/></p:transition>'
+        # Slides with "!!"-named objects use Morph (PowerPoint 2019/365); older apps fall back to a fade.
+        if any(c.get("name", "").startswith("!!") for c in root.iter("{%s}cNvPr" % NS["p"])):
+            trans = ('<mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">'
+                     '<mc:Choice xmlns:p159="http://schemas.microsoft.com/office/powerpoint/2015/09/main" Requires="p159">'
+                     '<p:transition xmlns:p14="http://schemas.microsoft.com/office/powerpoint/2010/main" spd="slow" p14:dur="1100">'
+                     '<p159:morph option="byObject"/></p:transition></mc:Choice>'
+                     '<mc:Fallback><p:transition spd="slow"><p:fade/></p:transition></mc:Fallback></mc:AlternateContent>')
         timing = ""
         if builds:
             nid = [2]
@@ -85,8 +93,10 @@ for item in zin.infolist():
         xml = xml.replace(anchor, anchor + trans + timing)
         data = xml.encode("utf-8")
         n = int(re.search(r"(\d+)", item.filename.split("/")[-1]).group(1))
+        if "p159:morph" in trans:
+            morphs.add(n)
         report[n] = {k: len(v) for k, v in sorted(builds.items())}
     zout.writestr(item, data)
 zout.close()
 for n in sorted(report):
-    print(f"slide {n:2d}: {len(report[n])} click(s)", report[n] if report[n] else "")
+    print(f"slide {n:2d}: {len(report[n])} click(s)", report[n] if report[n] else "", "MORPH" if n in morphs else "")
