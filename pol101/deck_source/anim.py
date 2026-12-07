@@ -1,6 +1,7 @@
 """Add on-click Fade entrance animations and a Fade slide transition to a pptxgenjs deck.
 
-Any shape or picture whose name starts with "b<k>_" appears on click k of its slide.
+Any shape or picture whose name starts with "b<k>_" appears on click k of its slide;
+"x<k>_" fades out on click k.
 Everything that shares a k appears together (first one "on click", the rest "with previous").
 Usage: python3 anim.py in.pptx out.pptx
 """
@@ -21,12 +22,12 @@ for item in zin.infolist():
         root = etree.fromstring(data)
         builds = {}
         for c in root.iter("{%s}cNvPr" % NS["p"]):
-            m = re.match(r"b(\d+)_", c.get("name", ""))
+            m = re.match(r"([bx])(\d+)_", c.get("name", ""))
             if not m:
                 continue
             owner = c.getparent().getparent()  # nvSpPr / nvPicPr -> sp / pic
             kind = etree.QName(owner).localname
-            builds.setdefault(int(m.group(1)), []).append((c.get("id"), kind, c.get("name")))
+            builds.setdefault(int(m.group(2)), []).append((c.get("id"), kind, c.get("name"), m.group(1)))
         xml = data.decode("utf-8")
         trans = '<p:transition spd="med"><p:fade/></p:transition>'
         timing = ""
@@ -39,11 +40,21 @@ for item in zin.infolist():
             bld = []
             for k in sorted(builds):
                 effects = []
-                for i, (spid, kind, nm) in enumerate(builds[k]):
+                for i, (spid, kind, nm, mode) in enumerate(sorted(builds[k], key=lambda t: t[3] == "x")):
                     node = "clickEffect" if i == 0 else "withEffect"
                     grp = ' grpId="0"' if kind == "sp" else ""
                     if kind == "sp":
                         bld.append(f'<p:bldP spid="{spid}" grpId="0" animBg="1"/>')
+                    if mode == "x":
+                        effects.append(
+                            f'<p:par><p:cTn id="{new()}" presetID="10" presetClass="exit" presetSubtype="0" fill="hold" nodeType="{node}">'
+                            f'<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
+                            f'<p:animEffect transition="out" filter="fade"><p:cBhvr><p:cTn id="{new()}" dur="400"/>'
+                            f'<p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl></p:cBhvr></p:animEffect>'
+                            f'<p:set><p:cBhvr><p:cTn id="{new()}" dur="1" fill="hold"><p:stCondLst><p:cond delay="399"/></p:stCondLst></p:cTn>'
+                            f'<p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr>'
+                            f'<p:to><p:strVal val="hidden"/></p:to></p:set></p:childTnLst></p:cTn></p:par>')
+                        continue
                     effects.append(
                         f'<p:par><p:cTn id="{new()}" presetID="10" presetClass="entr" presetSubtype="0" fill="hold"{grp} nodeType="{node}">'
                         f'<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
